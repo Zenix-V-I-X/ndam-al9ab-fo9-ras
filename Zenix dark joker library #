@@ -12105,3 +12105,6 @@ end)()
 local Window = ZenixLibrary.Window
 local CreateTab = ZenixLibrary.CreateTab
 local Notify = ZenixLibrary.Notify
+
+return ZenixLibrar
+-- by Zenix ivx only N1#
